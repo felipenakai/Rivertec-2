@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Rivertec: estrutura do sistema em 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div class="wrap">
+        <h1>Estrutura do sistema em 3D</h1>
+        <p class="sub">Monitor de molas Rivertec. Arraste para girar e aproxime com a roda do mouse, os dedos em pinça
+            ou os botões. Escolha uma parte pelos botões numerados.</p>
+        <div class="card">
+            <div id="c3"></div>
+            <div class="chips" style="margin:10px 0 0"><button id="zi">Aproximar +</button><button id="zo">Afastar
+                    −</button></div>
+            <p class="note" id="err" hidden>Não foi possível abrir o 3D neste aparelho. A descrição de cada parte
+                continua disponível abaixo.</p>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div class="card">
+            <h2 id="it"></h2>
+            <ul id="il"></ul>
+            <label id="exl" hidden>Abrir a caixa do nó <input type="range" id="ex" min="0" max="100" value="100"
+                    aria-label="Abrir a caixa do nó"></label>
+        </div>
+        <p class="note">Modelo esquemático, sem medidas reais. Posições de instalação são preliminares e dependem de
+            ensaios. Modelos confirmados em páginas de fabricante: Honeywell RTY e Analog Devices ADXL372. Os demais
+            itens são candidatos a validar.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
